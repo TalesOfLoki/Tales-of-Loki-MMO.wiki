@@ -32,3 +32,5 @@ Party System
 * Party Share Gap Level	An even-share party of 3 people will receive +5% exp 
 * An even-share party of 5 people will receive +5% exp
 * 50	(3 - 1) * 10% = 15% Bonus EXP	(5 - 1) * 10% = 20% Bonus EXP
+
+SP-Credits: _arjhay (RiRi)&evoz._ (Evoz)
