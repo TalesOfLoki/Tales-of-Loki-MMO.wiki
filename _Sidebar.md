@@ -38,3 +38,6 @@
 
 **Costume Enhancer**
 * [Costume Enhancer Guide & Tables](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Costume-Enhancer)
+
+**Map quest**
+* [Map Quest / Exploration](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Map-Quest)
