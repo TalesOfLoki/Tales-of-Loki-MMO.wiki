@@ -1,4 +1,4 @@
-Neo Skull Ring Quest Guide
+**Neo Skull Ring Quest Guide**
 
 <img width="187" height="202" alt="image" src="https://github.com/user-attachments/assets/5dfc2783-9d50-4c16-8e84-c7c46fccf475" />
 
@@ -29,7 +29,7 @@ Neo Skull Ring.
 * 75% chance to successfully receive a Neo Skull Ring
 * Failure = items + zeny are lost
 
-************Tips
+Tips
 
 Hunt extra 🃏 Skeleton-type Cards in advance
 Save 💍 Skull Rings from drops or trade with other players
