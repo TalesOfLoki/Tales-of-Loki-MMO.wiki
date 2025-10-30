@@ -18,3 +18,4 @@
 * [MVP PET](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Mvp-Pet)
 
 ***Vip Feature***
+[VIP Npc](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Vip-Features-Npc)
