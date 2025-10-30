@@ -27,3 +27,4 @@
 * [SHADOW SHARDS GAUNTS](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Shadow-Shard-Crafter-Gauntlets)
 * [SHADOW GAUNTLETS](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Shadow-Gauntlets)
 * [SHADOW SHARDS CRAFTER (BOOTS)](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Shadow-Shard-Crafter-Guide-%E2%80%93-Boots)
+* [SHADOW SHOES](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Shadow-Boots)
