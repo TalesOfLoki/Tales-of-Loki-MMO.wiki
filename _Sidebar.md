@@ -23,3 +23,4 @@
 
 ***Shadow Equipment***
 * [SHADOW SHARDS CRAFTER](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Shadow-Shard-Crafter)
+[SHADOW ARMORS](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Shadow-Armor)
