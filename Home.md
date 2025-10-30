@@ -1,4 +1,7 @@
-Welcome to the Tales-of-Loki-MMO wiki!
+**Welcome to the Tales-of-Loki-MMO wiki!**
+
+<img width="615" height="615" alt="logo-title" src="https://github.com/user-attachments/assets/350f1d94-b3a3-4ed8-9ca5-d13c42a493bb" />
+
 
 Available Device
 Browser/IOS	ANDROID/APK	PC/LAPTOP
