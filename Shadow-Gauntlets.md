@@ -1,4 +1,4 @@
-**Shadow Gauntlets of your choices**
+**Shadow Gauntlets of your choice**
 
 <img width="188" height="218" alt="image" src="https://github.com/user-attachments/assets/d9ebfc07-cd64-4bfb-ad25-09b77a127a07" />
 
