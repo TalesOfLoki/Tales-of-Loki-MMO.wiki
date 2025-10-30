@@ -17,5 +17,6 @@
 * [PENDANT OF SPIRIT](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Pendant-of-Spirit)
 * [MVP PET](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Mvp-Pet)
 
-***Vip Feature***
-[VIP Npc](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Vip-Features-Npc)
+***v-Vip & Vip zeny-Poring Coing***
+* [VIP Npc](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Vip-Features-Npc)
+* [vVip](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/30-Days-VIP-Promo)
