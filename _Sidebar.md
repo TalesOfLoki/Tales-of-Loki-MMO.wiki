@@ -1,8 +1,9 @@
-*installation Guide*
+***installation Guide***
 https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Game-Guide-and-Installation
-*Start your Journey*
+***Start your Journey***
 * [JOB CHANGER] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Job-Change
-*Quest Equipment*
+
+***Quest Equipment***
 * [RING OF STRENGHT] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-strength
 * [NEO SKULL RING] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Neo-Skull-Ring
 * [RING OF KNOWLEDGE] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-Knowledge
