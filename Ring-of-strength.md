@@ -26,7 +26,7 @@ Go to Loki Hall (90,61)
 
 <img width="277" height="130" alt="image" src="https://github.com/user-attachments/assets/c0063e9a-5eaf-4c69-a1a0-49f7944cac90" />
 
-💡 Tips
+Tips
 
 Prepare multiple sets of mats since success is only 5%
 Farm 🪲 Mantis Cards
