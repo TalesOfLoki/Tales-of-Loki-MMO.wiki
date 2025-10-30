@@ -1,4 +1,4 @@
-**Shadow Shard Crafter Guide – Gauntlets**
+**Shadow Shard Crafter Guide –For Gauntlets**
 
 <img width="280" height="138" alt="image" src="https://github.com/user-attachments/assets/ec3987b7-71e4-4341-a0f7-f5ab0b78b32d" />
 
