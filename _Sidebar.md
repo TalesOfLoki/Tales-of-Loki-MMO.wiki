@@ -30,3 +30,4 @@
 * [SHADOW SHOES](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Shadow-Boots)
 
 **Server Events and Instances**
+* [DEVIL SQUARE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Devil-Square)
