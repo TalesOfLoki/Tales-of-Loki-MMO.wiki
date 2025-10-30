@@ -1,3 +1,4 @@
 *Quest Equipment*
 
 * [RING OF STRENGHT] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-strength
+* [NEO SKULL RING] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Neo-Skull-Ring
