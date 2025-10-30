@@ -22,3 +22,4 @@
 * [vVip](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/30-Days-VIP-Promo)
 
 ***Shadow Equipment***
+* [SHADOW SHARDS CRAFTER](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Shadow-Shard-Crafter)
