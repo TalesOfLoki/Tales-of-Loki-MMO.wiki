@@ -34,4 +34,4 @@
 * [MVP LADDER](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/MVP-Ladder)
 
 **Mining**
-[MINING GUIDE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Mining)
+* [MINING GUIDE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Mining)
