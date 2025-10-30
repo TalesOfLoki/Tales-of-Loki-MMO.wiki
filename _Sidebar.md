@@ -32,3 +32,5 @@
 **Server Events and Instances**
 * [DEVIL SQUARE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Devil-Square)
 * [MVP LADDER](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/MVP-Ladder)
+
+**Mining**
