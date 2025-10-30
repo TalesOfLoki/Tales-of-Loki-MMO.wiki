@@ -41,3 +41,5 @@
 
 **Map quest**
 * [Map Quest / Exploration](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Map-Quest)
+
+**Refine, Enchant, Socket Npc's**
