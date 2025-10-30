@@ -16,3 +16,5 @@
 ***Mvp pet Quest***
 * [PENDANT OF SPIRIT](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Pendant-of-Spirit)
 * [MVP PET](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Mvp-Pet)
+
+***Vip Feature***
