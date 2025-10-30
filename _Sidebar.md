@@ -10,3 +10,4 @@
 * [RING OF KNOWLEDGE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-Knowledge)
 * [ESSENCE ARMOR](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Essence-Armor)
 * [DOOM ARMOR](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Doom-Armor)
+* [REFLECT SHIELD](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Reflect-Shield)
