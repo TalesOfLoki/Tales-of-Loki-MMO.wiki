@@ -8,3 +8,4 @@ https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Game-Guide-and-Installatio
 * [RING OF STRENGHT] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-strength
 * [NEO SKULL RING] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Neo-Skull-Ring
 * [RING OF KNOWLEDGE] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-Knowledge
+* [ESSENCE ARMOR] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Essence-Armor
