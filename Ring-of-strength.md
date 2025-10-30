@@ -15,7 +15,8 @@ Requirements
 * Ring [1] ×1
 * Mantis Card [1] ×1
 * 5,000,000 Zeny
-* How It Works
+
+How It Works
 
 Go to Loki Hall (90,61)
 
