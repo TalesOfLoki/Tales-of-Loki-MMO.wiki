@@ -1,4 +1,5 @@
-***installation Guide***
+*****installation Guide*****
+
 * [Download Link](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Game-Guide-and-Installation)
 
 ***Start your Journey***
