@@ -1,3 +1,6 @@
+*installation Guide*
+https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Game-Guide-and-Installation
+
 *Start your Journey*
 * [JOB CHANGER] https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Job-Change
 
