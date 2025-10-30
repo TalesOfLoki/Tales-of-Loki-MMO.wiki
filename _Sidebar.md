@@ -35,3 +35,5 @@
 
 **Mining**
 * [MINING GUIDE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Mining)
+
+**Costume Enhancer**
