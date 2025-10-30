@@ -14,3 +14,4 @@
 * [REFLECT SHIELD](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Reflect-Shield)
 
 ***Mvp pet Quest***
+* [PENDANT OF SPIRIT](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Pendant-of-Spirit)
