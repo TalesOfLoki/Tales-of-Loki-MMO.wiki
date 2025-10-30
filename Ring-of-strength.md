@@ -16,8 +16,6 @@ Requirements
 * Mantis Card [1] ×1
 * 5,000,000 Zeny
 
-How It Works
-
 Go to Loki Hall (90,61)
 
 * Talk to the Ring of Strength NPC
