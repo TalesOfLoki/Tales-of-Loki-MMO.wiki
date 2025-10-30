@@ -1,6 +1,6 @@
 **Welcome to the Tales-of-Loki-MMO wiki!**
 
-<img width="615" height="615" alt="logo-title" src="https://github.com/user-attachments/assets/350f1d94-b3a3-4ed8-9ca5-d13c42a493bb" />
+<img width="308" height="308" alt="logo-title" src="https://github.com/user-attachments/assets/d86dcbf0-0201-4bf4-b849-f869215ab795" />
 
 
 Available Device
