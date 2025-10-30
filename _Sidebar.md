@@ -1,11 +1,11 @@
 ***installation Guide***
-https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Game-Guide-and-Installation
+* [Download Link](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Game-Guide-and-Installation)
 
 ***Start your Journey***
-* [JOB CHANGER]https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Job-Change
+* [JOB CHANGER](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Job-Change)
 
 ***Quest Equipment***
-* [RING OF STRENGHT]https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-strength
-* [NEO SKULL RING]https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Neo-Skull-Ring
-* [RING OF KNOWLEDGE]https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-Knowledge
-* [ESSENCE ARMOR]https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Essence-Armor
+* [RING OF STRENGHT](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-strength)
+* [NEO SKULL RING](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Neo-Skull-Ring)
+* [RING OF KNOWLEDGE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Ring-of-Knowledge)
+* [ESSENCE ARMOR](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Essence-Armor)
