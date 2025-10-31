@@ -2,6 +2,9 @@
 
 * [Download Link](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Game-Guide-and-Installation)
 
+**Auto Attack Features**
+* [Auto Attack / Support]-[Online/Offline](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Auto-Attack-Settings)
+
 ***Start your Journey***
 * [JOB CHANGER](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Job-Change)
 
