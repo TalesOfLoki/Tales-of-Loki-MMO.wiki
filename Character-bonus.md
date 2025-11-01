@@ -1,4 +1,4 @@
-Character Bonus Feature
+**Character Bonus Feature**
 
 You can get Additional Bonus stats from your characters.Should be level 125 but you cannot get twice bonus on same class or Job
 Example if you have 2 Lord Knight in your account only 1 will work
