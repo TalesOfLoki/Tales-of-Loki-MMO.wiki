@@ -33,7 +33,7 @@
 * [SHADOW SHOES](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Shadow-Boots)
 
 *Character Bonus Feature**
-[Character Bonus](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Character-bonus)
+* [Character Bonus](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Character-bonus)
 
 **Server Events and Instances**
 * [DEVIL SQUARE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Devil-Square)
