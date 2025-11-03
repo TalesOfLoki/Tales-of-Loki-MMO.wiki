@@ -35,6 +35,9 @@
 *Character Bonus Feature*
 * [Character Bonus](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Character-bonus)
 
+*Card Collection Feature*
+* [Card Collection](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Card-Collection)
+
 **Server Events and Instances**
 * [DEVIL SQUARE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Devil-Square)
 * [MVP LADDER](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/MVP-Ladder)
