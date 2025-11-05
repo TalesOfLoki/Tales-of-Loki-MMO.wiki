@@ -5,6 +5,9 @@
 **Auto Attack Features**
 * [Auto Attack / Support-Online/Offline](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Auto-Attack-Settings)
 
+*Autoloot*
+* [AUTOLOOT SETTINGS](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Autoloot)
+
 ***Start your Journey***
 * [JOB CHANGER](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Job-Change)
 
