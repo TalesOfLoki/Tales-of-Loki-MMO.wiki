@@ -6,7 +6,7 @@ Before Installation:
 * Exclude the Folder: Add the installation folder to your anti-virus exclusion list to prevent false positives.
 * Installation Steps:
 
-Download the Client: Download the https://talesofloki.com/pages/download/ client from the official website or a trusted source.
+Download the Client: -> https://talesofloki.com/pages/download/ client from the official website or a trusted source.
 * Create a Folder: Create a new folder for the client (Tales of Loki).
 * Extract the Client: Extract the downloaded client files to the created folder.
 * Run the installer (usually "Setup.exe" or "Install.exe") and follow the prompts.
