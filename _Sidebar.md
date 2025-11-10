@@ -41,6 +41,9 @@
 *Card Collection Feature*
 * [Card Collection](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Card-Collection)
 
+*Costume Deposit Feature*
+* [Costume Deposit](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Costume-Deposit)
+
 **Server Events and Instances**
 * [DEVIL SQUARE](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Devil-Square)
 * [MVP LADDER](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/MVP-Ladder)
