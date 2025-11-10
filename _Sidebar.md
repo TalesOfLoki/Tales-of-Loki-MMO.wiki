@@ -55,4 +55,4 @@
 * [Map Quest / Exploration](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Map-Quest)
 
 **Zeny to Donation Ticket**
-[Zeny to Pods](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Zeny-to-Donation-Ticket-(Pods))
+* [Zeny to Pods](https://github.com/TalesOfLoki/Tales-of-Loki-MMO/wiki/Zeny-to-Donation-Ticket-(Pods))
