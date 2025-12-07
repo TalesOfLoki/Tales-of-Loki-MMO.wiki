@@ -16,47 +16,40 @@ Leveling pace heavily depends on your initial skill allocation, especially for y
 * 🛡️ Swordman / Knight / Lord Knight (LK)
 * Early Focus: Max Magnum Break first (level 10). Use it to AoE mobs of Orcs (40-55).
 
-Second Job (Knight): Max Bowling Bash. This is your primary Pre-Renewal AoE skill. Use it for mobbing in Orc Dungeon, Hode/Sandman, and GH Prison.
-
-Trans. Job (Lord Knight): Brandish Spear is your second AoE option, useful for line-AoE and specific maps like Magma Dungeon F2.
+1. Second Job (Knight): Max Bowling Bash. This is your primary Pre-Renewal AoE skill. Use it for mobbing in Orc Dungeon, Hode/Sandman, and GH Prison.
+1. Trans. Job (Lord Knight): Brandish Spear is your second AoE option, useful for line-AoE and specific maps like Magma Dungeon F2.
 
 * 🗡️ Thief / Assassin / Assassin Cross (SinX)
 * Early Focus: Max Double Attack and Dodge (Flee). Your initial leveling is mostly auto-attack/melee.
 
-Second Job (Assassin): Max Sonic Blow for single-target burst or Grimtooth for an AoE that requires a Katar. Katar is better for leveling due to the extra crit rate.
-
-Trans. Job (Assassin Cross): Enchant Poison and Meteor Assault (if going dual dagger). Rely heavily on Grimtooth or Double Attack/Crit build with the Flee spots.
+1. Second Job (Assassin): Max Sonic Blow for single-target burst or Grimtooth for an AoE that requires a Katar. Katar is better for leveling due to the extra crit rate.
+1. Trans. Job (Assassin Cross): Enchant Poison and Meteor Assault (if going dual dagger). Rely heavily on Grimtooth or Double Attack/Crit build with the Flee spots.
 
 * 🧙 Mage / Wizard / High Wizard (HW)
 * Early Focus: Max Firebolt and Fire Wall. Fireball is your earliest AoE (level 10) for mobbing Orcs.
 
-Second Job (Wizard): Max Storm Gust and Lord of Vermillion for massive AoE mob killing (Ice/Wind element). Focus on Undead monsters (like in GH) with Storm Gust to abuse the freeze effect.
-
-Trans. Job (High Wizard): Master Meteor Storm for Fire AoE and utilize Sightrasher for hitting cloaked mobs (e.g., in GH Prison).
+1. Second Job (Wizard): Max Storm Gust and Lord of Vermillion for massive AoE mob killing (Ice/Wind element). Focus on Undead monsters (like in GH) with Storm Gust to abuse the freeze effect.
+1. Trans. Job (High Wizard): Master Meteor Storm for Fire AoE and utilize Sightrasher for hitting cloaked mobs (e.g., in GH Prison).
 
 * 🏹 Archer / Hunter / Sniper (Sniper)
 * Early Focus: Max Arrow Shower. This is one of the easiest AoE skills to acquire and spam. Get Vulture's Eye for range.
 
-Second Job (Hunter): Max Double Strafe for single-target damage/bossing, and use traps (like Blast Mine or Land Mine) for additional AoE/control, especially in crowded maps like Orc Dungeon.
-
-Trans. Job (Sniper): The leveling focus remains largely the same: Arrow Shower for mobs and Double Strafe for high-HP targets. This is often cited as the fastest and easiest class to level.
+1. Second Job (Hunter): Max Double Strafe for single-target damage/bossing, and use traps (like Blast Mine or Land Mine) for additional AoE/control, especially in crowded maps like Orc Dungeon.
+1. Trans. Job (Sniper): The leveling focus remains largely the same: Arrow Shower for mobs and Double Strafe for high-HP targets. This is often cited as the fastest and easiest class to level.
 
 * ⚕️ Acolyte / Priest / High Priest (HP)
 * Early Focus: Max Heal and Blessing. Your leveling will be heavily reliant on Turn Undead (TU).
 
 Second Job (Priest): Max Turn Undead and Magnus Exorcismus (ME).
 
-TU Build (Solo): Ideal for one-shotting Undead monsters (like Orc Zombies/Skeletons, GH Undead). You need high LUK and INT.
-
-Support Build (Party): Max Lex Aeterna, Assumptio, Kyrie Eleison. Level by supporting a strong AoE class in parties (GH Prison, Magma F2).
-
-Trans. Job (High Priest): Same strategy, but with better stats and skills. You are essential for party leveling.
+1. TU Build (Solo): Ideal for one-shotting Undead monsters (like Orc Zombies/Skeletons, GH Undead). You need high LUK and INT.
+1. Support Build (Party): Max Lex Aeterna, Assumptio, Kyrie Eleison. Level by supporting a strong AoE class in parties (GH Prison, Magma F2).
+1. Trans. Job (High Priest): Same strategy, but with better stats and skills. You are essential for party leveling.
 
 * 💰 Merchant / Blacksmith / Whitesmith (WS)
 * Early Focus: Max Mammonite. Get Cart Revolution as soon as possible.
 
-Second Job (Blacksmith): Cart Revolution is your primary AoE leveling tool. It deals neutral damage and is effective on most mobbing spots (Orc Dungeon, Hode/Sandman). You need to learn how to push mobs against a wall to hit them multiple times.
+1. Second Job (Blacksmith): Cart Revolution is your primary AoE leveling tool. It deals neutral damage and is effective on most mobbing spots (Orc Dungeon, Hode/Sandman). You need to learn how to push mobs against a wall to hit them multiple times.
+1. Trans. Job (Whitesmith): Meltdown and Maximum Power Thrust for bossing/MVP. Leveling is still primarily Cart Revolution. The high Zeny farming ability of this class (Overcharge/Discount) will allow you to buy better gears and consumables.
 
-Trans. Job (Whitesmith): Meltdown and Maximum Power Thrust for bossing/MVP. Leveling is still primarily Cart Revolution. The high Zeny farming ability of this class (Overcharge/Discount) will allow you to buy better gears and consumables.
-
-Remember to always carry Free Battle Manuals (often given by Eden Group) and use them when turning in quests or preparing for a big mobbing session to maximize EXP gain.
+* Remember to always carry Free Battle Manuals (often given by Eden Group) and use them when turning in quests or preparing for a big mobbing session to maximize EXP gain.
