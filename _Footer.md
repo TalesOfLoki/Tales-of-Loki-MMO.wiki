@@ -1,4 +1,4 @@
-Leveling Guide
+***Leveling Guide***
 
 * <!--StartFragment--><html><head></head><body><h2 data-path-to-node="3" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">General Leveling Route (Base 1-99)</h2><p data-path-to-node="4" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">This general route is effective for most classes, especially those with good AoE skills.</p>
 * Level Range | Recommended Location(s) | Primary Strategy / Notes
