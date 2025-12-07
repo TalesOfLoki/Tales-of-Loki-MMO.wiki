@@ -39,8 +39,7 @@ Leveling pace heavily depends on your initial skill allocation, especially for y
 
 * ⚕️ Acolyte / Priest / High Priest (HP)
 * Early Focus: Max Heal and Blessing. Your leveling will be heavily reliant on Turn Undead (TU).
-
-Second Job (Priest): Max Turn Undead and Magnus Exorcismus (ME).
+* Second Job (Priest): Max Turn Undead and Magnus Exorcismus (ME).
 
 1. TU Build (Solo): Ideal for one-shotting Undead monsters (like Orc Zombies/Skeletons, GH Undead). You need high LUK and INT.
 1. Support Build (Party): Max Lex Aeterna, Assumptio, Kyrie Eleison. Level by supporting a strong AoE class in parties (GH Prison, Magma F2).
