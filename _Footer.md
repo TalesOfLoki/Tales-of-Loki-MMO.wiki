@@ -51,4 +51,4 @@ Leveling pace heavily depends on your initial skill allocation, especially for y
 1. Second Job (Blacksmith): Cart Revolution is your primary AoE leveling tool. It deals neutral damage and is effective on most mobbing spots (Orc Dungeon, Hode/Sandman). You need to learn how to push mobs against a wall to hit them multiple times.
 1. Trans. Job (Whitesmith): Meltdown and Maximum Power Thrust for bossing/MVP. Leveling is still primarily Cart Revolution. The high Zeny farming ability of this class (Overcharge/Discount) will allow you to buy better gears and consumables.
 
-* Remember to always carry Free Battle Manuals (often given by Eden Group) and use them when turning in quests or preparing for a big mobbing session to maximize EXP gain.
+* Remember to always carry Free Battle Manuals (often given in Shower Event and Daily Reward) and use them when turning in quests or preparing for a big mobbing session to maximize EXP gain.
