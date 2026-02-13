@@ -9,7 +9,7 @@ https://ragnabrowser.com
 
 For mobile players get APK NOW!	
 Download Page
-https://vps-5a2e1dcf.vps.ovh.ca/Tales%20of%20Loki_01_11_25.zip
+https://tinyurl.com/v5k4ec2y
 
 Server Timeline
 * Episode 13.2 + Modified Mobs / Maps and New content
